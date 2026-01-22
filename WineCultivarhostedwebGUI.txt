@@ -1,0 +1,9 @@
+Name: Anita Etroo
+
+Matric Number:250000253
+
+Model persistense Method: Pickle
+
+Live Url of the hosted appilication: https://winecultival-prediction.onrender.com/
+
+Github repository link: https://github.com/Anita-eng-hug/WineCultival_Prediction/blob/master/app.py
